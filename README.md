@@ -31,6 +31,9 @@ This section contains our core governing documents and administrative tools.
 *   **Election Records:**
     *   [Election Records](01_governance/election_records/)
 
+*   **Strategic Planning:**
+    *   [Possible Iterations](possible iterations.md)
+
 ---
 
 ## 💼 Committee Workstreams
